@@ -6531,19 +6531,19 @@ I thought the world was much simpler.
 
 勝てない勝負はなく
 Katenai shoubu wa naku.
-That no battle is unwinnable,
+Nothing was unbeatable,
 
 努力は報われるもので
 Doryoku wa muku wareru mono de,
-every effort is rewarded,
+every effort was rewarded,
 
 全ては可能だと
 subete wa kanou da to.
-and everything is possible.
+and everything was possible.
 
 曇りなき眼で世界を見て思った
 Kumorinaki manako de sekai o mite omotta.
-I looked through eyes untried by reality.
+I looked through eyes untouched by reality.
 
 あれは…
 Are wa…
@@ -6599,19 +6599,19 @@ You put an end to the eternal war.
 
 なのに…
 Nano ni—
-And still—
+And yet—
 
 おかしいよね
 Okashii yo ne.
-it's weird.
+weird, isn't it?
 
 どうしてかな… お姉ちゃん…
 Doushite ka na… oneechan…
-Why for your sister…
+Why your sister…
 
 どうして こんなに悔しいのかな
 Doushite konna ni kuyashii no ka na?
-Why does this feel so unbearable?!
+why can't she come to terms with it?
 
 ゲームはまだ終わってないからだよ
 Geemu wa mada owattenai kara da yo
@@ -6633,6 +6633,10 @@ puts us in a perpetual check.
 Hajimete da ne boku to hikiwaketa no!
 It’s the first time you’ve drawn with me!
 
+
+1:37:23
+
+
 誰にも作られず
 Dare ni mo tsukurare zu.
 Created by no one.
@@ -6647,7 +6651,7 @@ Pleaded for by no one.
 
 ただ己の意志で、獣から二足で立ち上がり―
 Tada onore no ishi de, kemono kara nisoku de tachiagari.
-Solely by its own effort, it rose from beast to walking on two legs.
+Solely by its own effort, it rose from beast to stand on two legs.
 
 知性を手にした名もなき種族
 Chisei o te ni shita na mo naki shuzoku
@@ -6659,7 +6663,7 @@ humans.
 
 君たちに 唯一神として名を与える
 Kimitachi ni yuiitsu-shin to shite na o ataeru.
-And unto you, the Sole God shall bestow a name.
+And as the Sole God, I shall bestow a name upon you.
 
 “イマニティ”と
 Imaniti to.
