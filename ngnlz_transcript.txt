@@ -6673,14 +6673,12 @@ Immanity.
 Soshite…
 And so…
 
-// Monologue needs correction
 知性ありしと自称するイクシードよ！
 Chisei arishi to jishou suru Exceed yo!
-All ye who claim yourself sentient! Ixseed!
+All those who proclaim themselves sentient! Ixseed!
 
 亡き遺志 アシエイトを継いで
 Naki ishi Ashieito o tsuide.
-For the dead, taking up Ashieito…
 As the will of the dead, embracing Ashieito.
 
 種族の同意アッシエントをなし
@@ -6709,7 +6707,7 @@ Now… let the game go on!
 
 その話…
 Sono hanashi…
-That story…
+About that story…
 
 どこまでウソで どこまでマジです？
 Doko made uso de doko made maji desu?
@@ -6717,7 +6715,7 @@ What of it was a lie and what was true?
 
 そりゃあ ホントに全部 話したら 語られない神話じゃ なくなっちゃうでしょ?
 Soryaa hontoni zenbu hanashitara katara renai shinwa janaku natchaudesho?
-Well, if I were to tell you everything, it wouldn't be an unspoken myth anymore, would it?
+Well, if I were to tell you everything, it wouldn't be an unspoken myth anymore, right?
 
 やっぱり お前 いけ好かねえです
 Yappari omae ikesukanee desu.
@@ -6725,7 +6723,7 @@ You really can be a jerk.
 
 でも なでるのうめえから許すです
 Demo… naderu no umee kara yurusu desu.
-But… you pet well, so I forgive you.
+But… you're good at petting, so I forgive you.
 
 Izuna!
 *
@@ -6741,25 +6739,25 @@ Sora, Shiro, Steph.
 
 あー もう！どこ行ってたんだよ？
 Aa mou! Doko itteta nda yo?
-Oh, come on! Where on earth have you been?
+Oh, come on! Where have you been?
 
 世の中には怪しい人もいるんだぞ！
 Yo no naka ni wa ayashii hito mo iru nda zo!
-There's so many clingy weirdos out there!
+There's so many shady weirdos out there!
 
 にぃみたいなのとか。
 Nii mitai na no toka.
-Clingy like a brother.
+Like brother, for example.
 
 白みたいなのとか。
 Shiro mitai na no toka.
-Clingy like a Shiro.
+Like Shiro, for example.
 
-勝ち逃げしやがったです。
-Kachi-nige shiyagatta desu.
-Bastard ran off before the rematch.
+勝ち逃げしやがったです…
+Kachi-nige shiyagatta desu…
+Bastard got away with winning…
 
-いづなさん ダメですわよ
+いづなさん ダメですわよ。
 Izuna-san dame desu wayo.
 Izuna, that's not okay.
 
@@ -6781,7 +6779,7 @@ Jibril!
 
 はーい はいはーい！
 Haai hai haai!
-Yees, yes, yes!
+Yeees! At once!
 
 読めるか？
 Yomeru ka?
@@ -6829,7 +6827,7 @@ Schwi…
 
 あれは イマニティでは ございませんでしたし…
 are wa Immaniti de wa gozaimasen deshita shi…
-Well that thing couldn't be the part of Immanity…
+Well, that thing couldn't belong to Immanity…
 
 いづな 知ってる気がする… です
 Izuna shitteru ki ga suru… desu.

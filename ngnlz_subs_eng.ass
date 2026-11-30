@@ -18,9 +18,9 @@ Video File: ../../../Videos/No Game No Life Zero/[YURI] No Game No Life Zero (Du
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 1618
-Active Line: 1629
-Video Position: 141633
+Scroll Position: 1648
+Active Line: 1649
+Video Position: 143026
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -1661,24 +1661,24 @@ Dialogue: 5,1:38:05.43,1:38:07.31,Default,,0,0,0,,now you shall all be bound by 
 Dialogue: 5,1:38:08.08,1:38:10.95,Default,,0,0,0,,As of this day, the world is forever changed!
 Dialogue: 5,1:38:12.49,1:38:15.10,Default,,0,0,0,,Now… let the game go on!
 Dialogue: 5,1:38:27.27,1:38:29.07,Default,,0,0,0,,About that story…
-Dialogue: 5,1:38:29.07,1:38:31.57,Default,,0,0,0,,what of it was a lie\Nand what was true?
+Dialogue: 5,1:38:29.07,1:38:31.57,Default,,0,0,0,,What was a lie and what was true?
 Dialogue: 5,1:38:31.57,1:38:37.25,Default,,0,0,0,,Well, if I were to tell you everything, it wouldn't be an unspoken myth anymore, right?
 Dialogue: 5,1:38:37.72,1:38:40.31,Default,,0,0,0,,You really can be a jerk.
-Dialogue: 5,1:38:42.04,1:38:45.19,Default,,0,0,0,,But… you pet quite well, so I forgive you.
+Dialogue: 5,1:38:42.04,1:38:45.19,Default,,0,0,0,,But… you're good at petting, so I forgive you.
 Dialogue: 5,1:38:45.35,1:38:46.52,Default,,0,0,0,,Izuna!
 Dialogue: 5,1:38:46.90,1:38:48.23,Default,,0,0,0,,Izuna!
 Dialogue: 5,1:38:49.79,1:38:52.50,Default,,0,0,0,,Sora, Shiro, Steph…
-Dialogue: 5,1:38:53.57,1:38:56.32,Default,,0,0,0,,Oh, come on! Where on earth have you been?
-Dialogue: 5,1:38:56.32,1:38:58.97,Default,,0,0,0,,There's so many clingy weirdos out there!
-Dialogue: 5,1:38:58.97,1:39:00.71,Default,,0,0,0,,Clingy like a brother.
-Dialogue: 5,1:39:00.71,1:39:02.89,Default,,0,0,0,,Clingy like Shiro.
-Dialogue: 5,1:39:02.03,1:39:04.45,Alt,,0,0,0,,Bastard ran off before the rematch.
+Dialogue: 5,1:38:53.57,1:38:56.32,Default,,0,0,0,,Oh, come on! Where have you been?
+Dialogue: 5,1:38:56.32,1:38:58.97,Default,,0,0,0,,There's so many shady weirdos out there!
+Dialogue: 5,1:38:58.97,1:39:00.71,Default,,0,0,0,,Like brother, for example.
+Dialogue: 5,1:39:00.71,1:39:02.89,Default,,0,0,0,,Like Shiro, for example.
+Dialogue: 5,1:39:02.03,1:39:04.45,Alt,,0,0,0,,Bastard got away with winning…
 Dialogue: 5,1:39:04.84,1:39:07.43,Default,,0,0,0,,Izuna, that wasn’t proper.
 Dialogue: 5,1:39:07.43,1:39:10.03,Default,,0,0,0,,There really are weirdos like these two out there—
 Dialogue: 5,1:39:12.63,1:39:15.53,Default,,0,0,0,,Eeek! The heck was that?!
 Dialogue: 5,1:39:17.72,1:39:19.33,Default,,0,0,0,,What’s this writing?
 Dialogue: 5,1:39:19.84,1:39:21.16,Default,,0,0,0,,Jibril.
-Dialogue: 5,1:39:21.62,1:39:23.91,Default,,0,0,0,,Yees, yes, yes!
+Dialogue: 5,1:39:21.62,1:39:23.91,Default,,0,0,0,,Yeees! At once!
 Dialogue: 5,1:39:24.13,1:39:25.37,Default,,0,0,0,,Can you read this?
 Dialogue: 5,1:39:25.37,1:39:29.03,Default,,0,0,0,,Immanity languae from before the unification, hmm?
 Dialogue: 5,1:39:29.31,1:39:33.03,Default,,0,0,0,,Come to think of it, it is all her fault, isn't it?
@@ -1690,7 +1690,7 @@ Dialogue: 5,1:39:47.96,1:39:49.82,Default,,0,0,0,,The pride of the Dola family.
 Dialogue: 5,1:39:49.82,1:39:51.45,Default,,0,0,0,,And the other two…?
 Dialogue: 5,1:39:51.78,1:39:54.63,Default,,0,0,0,,Well… I don’t really know.
 Dialogue: 5,1:39:54.81,1:39:55.99,Default,,0,0,0,,Schwi…
-Dialogue: 5,1:39:56.90,1:39:59.76,Default,,0,0,0,,Well, that thing couldn't belong to the Immanity…
+Dialogue: 5,1:39:56.90,1:39:59.76,Default,,0,0,0,,Well, that thing couldn't belong to Immanity…
 Dialogue: 5,1:40:02.96,1:40:06.23,Default,,0,0,0,,Izuna has heard that name before…
 Dialogue: 5,1:40:08.39,1:40:09.60,Default,,0,0,0,,I guess…
 Dialogue: 5,1:40:11.91,1:40:15.86,Default,,0,0,0,,The world itself… indeed is a simple thing.
