@@ -19,8 +19,8 @@ Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
 Scroll Position: 1618
-Active Line: 1623
-Video Position: 140930
+Active Line: 1629
+Video Position: 141633
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -1653,11 +1653,11 @@ Dialogue: 5,1:37:41.53,1:37:42.59,Default,,0,0,0,,humans.
 Dialogue: 5,1:37:43.56,1:37:47.21,Default,,0,0,0,,And as the Sole God, I shall bestow a name upon you.
 Dialogue: 5,1:37:48.69,1:37:50.12,Default,,0,0,0,,Immanity.
 Dialogue: 5,1:37:51.08,1:37:52.33,Default,,0,0,0,,And so…
-Dialogue: 5,1:37:53.51,1:37:56.90,Default,,0,0,0,,all those who proclaim themselves sentient! Ixseed!
-Dialogue: 5,1:37:57.92,1:38:00.57,Default,,0,0,0,,For the dead, taking over Ashieito.
-Dialogue: 5,1:38:00.57,1:38:03.72,Default,,0,0,0,,With the unity of races, leaving Aschiento.
-Dialogue: 5,1:38:03.72,1:38:05.43,Default,,0,0,0,,Upon the Ten Covenants,
-Dialogue: 5,1:38:05.43,1:38:07.31,Default,,0,0,0,,you all shall obey Aschente!
+Dialogue: 5,1:37:53.51,1:37:56.90,Default,,0,0,0,,All those who proclaim themselves sentient! Ixseed!
+Dialogue: 5,1:37:57.92,1:38:00.57,Default,,0,0,0,,As the will of the dead, embracing Ashieito.
+Dialogue: 5,1:38:00.57,1:38:03.72,Default,,0,0,0,,For peace among races, establishing Aschiento.
+Dialogue: 5,1:38:03.72,1:38:05.43,Default,,0,0,0,,Under the Ten Covenants,
+Dialogue: 5,1:38:05.43,1:38:07.31,Default,,0,0,0,,now you shall all be bound by Aschente!
 Dialogue: 5,1:38:08.08,1:38:10.95,Default,,0,0,0,,As of this day, the world is forever changed!
 Dialogue: 5,1:38:12.49,1:38:15.10,Default,,0,0,0,,Now… let the game go on!
 Dialogue: 5,1:38:27.27,1:38:29.07,Default,,0,0,0,,About that story…
