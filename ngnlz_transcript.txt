@@ -6773,8 +6773,8 @@ Eeek! The heck was that?!
 Nanda kono moji?
 What’s this writing?
 
+ジブリール！
 Jibril!
-*
 *
 
 はーい はいはーい！
@@ -6785,37 +6785,37 @@ Yeees! At once!
 Yomeru ka?
 Can you read this?
 
-イマニティ語が統一される前の言語でございますね
+イマニティ語が統一される前の言語でございますね？
 Immanity-go ga touitsu sareru mae no gengo de gozaimasu ne.
-Immanity languae from before the unification, hmm?
+Immanity language from before the unification, hm?
 
-よく考えたら大体 こいつのせいじゃねえかです
+よく考えたら大体 こいつのせいじゃねえかです。
 Yoku kangaetara, daitai koitsu no sei ja nee ka, desu?
-Come to think of it, it's all her fault, isn't it?
+Come to think of it, it's mainly her fault, isn't it?
 
+コローネ･ドーラ　リク･ドーラ シュヴィ･ドーラ。
 Couronne Dola, Riku Dola, Schwi Dola.
 *
-*
 
+コローネ･ドーラ？
 Couronne Dola?
 *
-*
 
-エルキア建国の女王ですわ
+エルキア建国の女王ですわ。
 Elkia kenkoku no joō desu wa.
 The founding queen of Elkia.
 
 生涯 泣いた姿を見た者はなく 知性と笑顔にあふれた才女
 Shougai naita sugata o mita mono wa naku, chisei to egao ni afureta saijo.
-Never in her life was she seen to cry. A brilliant woman full of wit and joy.
+Never in her life was she seen to cry.　A brilliant woman, full of wit and joy.
 
 ドーラ家の誇りですわ
 Dola-ke no hokori desu wa.
 The pride of the Dola family.
 
-あと２人は？
-Ato futari wa?
-And the other two?
+あと２人は…？
+Ato futari wa…?
+And the other two…?
 
 さあ… 存じ上げませんが
 Saa… zonji agemasen ga.
@@ -6829,25 +6829,26 @@ Schwi…
 are wa Immaniti de wa gozaimasen deshita shi…
 Well, that thing couldn't belong to Immanity…
 
-いづな 知ってる気がする… です
+いづな 知ってる気がする… です。
 Izuna shitteru ki ga suru… desu.
 Izuna has heard that name before.
+Izuna feels like she's heard that before.
 
 たぶん…
 Tabun…
 I think…
 
-世界なんてさ 本当は単純なものなんだよ
+世界なんてさ 本当は単純なものなんだよ。
 Sekai nante sa… hontou wa tanjun na mono nan da yo.
-The world itself… indeed is a simple thing.
+The world, you know… is indeed a simple thing.
 
-彼が感じたとおりに
-Kare ga kanjita touri ni
-Exactly as he thought.
+彼が感じたとおりに。
+Kare ga kanjita touri ni,
+Just the way he saw it.
 
-せっかく僕が作った単純なゲーム
-Sekka​ku boku ga tsukutta tanjun na geimu.
-Thus, I strove to make a simple game.
+せっかく僕が作った単純なゲーム　( だ )。
+Sekka​ku boku ga tsukutta tanjun na geimu ( da ).
+A simple game I slaved away at making.
 
 ややこしく して いる 連中 を
 Yayakoshiku shite iru renchuu o.
@@ -6855,7 +6856,7 @@ All those guys complicating it…
 
 君たち なら やれるよね
 Kimitachi nara yareru yo ne
-you can handle them, don't you?
+you can handle them, right?
 
 だから！
 dakara!
